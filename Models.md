@@ -1,5 +1,3 @@
-# Models 
-
 These are models that will be represented in this application, in simple terms. These are here for my personal reference, or if you are a beginner with Python and find the models.py hard to read.
 
 **User** {
