@@ -1,5 +1,15 @@
 # User Stories
 
+### Accounts
+
+- User can register an account
+
+- User can login 
+
+- User can logout
+
+- User can view dynamically generated account information on all pages
+
 ### Dashboard
 
 - User can view their profile
