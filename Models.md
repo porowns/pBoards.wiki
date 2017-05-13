@@ -16,13 +16,13 @@ These are models that will be represented in this application, in simple terms. 
 
 **Board** {
 
-&nbsp; &nbsp; &nbsp; &nbsp; name : String
+&nbsp; &nbsp; &nbsp; &nbsp; title : String
 
-&nbsp; &nbsp; &nbsp; &nbsp; category : Category Object
+&nbsp; &nbsp; &nbsp; &nbsp; category : List of Categories
 
-&nbsp; &nbsp; &nbsp; &nbsp; moderators : List of Marked Users
+&nbsp; &nbsp; &nbsp; &nbsp; moderator : Foreign key to a user
 
-&nbsp; &nbsp; &nbsp; &nbsp; posts : Posts filtered by Category
+&nbsp; &nbsp; &nbsp; &nbsp; posts : Posts that are assigned that board via foreign key
 
 };
 
@@ -32,9 +32,9 @@ These are models that will be represented in this application, in simple terms. 
 
 &nbsp; &nbsp; &nbsp; &nbsp; body : String
 
-&nbsp; &nbsp; &nbsp; &nbsp; category : Category Object
+&nbsp; &nbsp; &nbsp; &nbsp; board : Foreign Key to a board 
 
-&nbsp; &nbsp; &nbsp; &nbsp; author : User Object
+&nbsp; &nbsp; &nbsp; &nbsp; author : For Key to a user
 
 };
 
@@ -42,10 +42,10 @@ These are models that will be represented in this application, in simple terms. 
 
 &nbsp; &nbsp; &nbsp; &nbsp; userid : Link to User Object
 
-&nbsp; &nbsp; &nbsp; &nbsp; pinned_boards : List of Boards
+&nbsp; &nbsp; &nbsp; &nbsp; pinned_boards : List of Board titles
 
-&nbsp; &nbsp; &nbsp; &nbsp; friends : List of Marked Users
+&nbsp; &nbsp; &nbsp; &nbsp; friends : List of usernames
 
-&nbsp; &nbsp; &nbsp; &nbsp; enemies : List of Marked Users
+&nbsp; &nbsp; &nbsp; &nbsp; enemies : List of usernames
 
 };
